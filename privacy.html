@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: June 15, 2026</p>
+  <p class="muted">Last updated: December 25, 2026</p>
 
   <p>Subify ("the app") is designed to keep your subscription information private. This policy explains what the app does and does not do with your data.</p>
 
@@ -27,7 +27,12 @@
   <p>Subify does not require an account or sign-in. It contains no analytics, advertising, or third-party tracking software. The app does not collect, sell, or share personal data, and does not track you across apps or websites.</p>
 
   <h2>Network use</h2>
-  <p>The app makes one type of network request: when you search for a subscription, the name you type is sent to Apple's public iTunes Search API (itunes.apple.com) to find a matching app icon. This request is handled by Apple; the developer does not receive or store it. No other personal data is transmitted.</p>
+  <p>The app makes two types of network requests:</p>
+  <ul>
+    <li><strong>App icons.</strong> When you search for a subscription, the name you type is sent to Apple's public iTunes Search API (itunes.apple.com) to find a matching app icon, which is then downloaded from Apple.</li>
+    <li><strong>Exchange rates (version 10.1 and later).</strong> To show prices in Saudi riyals, the app downloads exchange rates from Frankfurter (frankfurter.dev). The request contains a fixed list of currencies and, to find the rates for your earlier payments, a start date. Your subscriptions and amounts are never sent.</li>
+  </ul>
+  <p>These requests go directly from your device to Apple and Frankfurter, which can see your IP address, as with any internet request. The developer does not receive or store them. No other personal data is transmitted.</p>
 
   <h2>Notifications</h2>
   <p>If you enable reminders, the app schedules local notifications on your device (for renewals, free-trial endings, and scheduled suspensions). These are generated and delivered entirely on-device.</p>
